@@ -23,7 +23,7 @@
 <p><strong>バディ招待</strong>：招待コードを使うと、招待コード、ユーザーIDを元に戻せない形に変換した値、潜った回数（3回まで）を、Apple の iCloud（CloudKit）にあるこのアプリのデータベースに保存します。友達が潜った人数を数えて、お礼を渡すためだけに使います。名前や写真は保存しません。iCloud のアカウント情報は Apple が取り扱い、運営者は受け取りません。</p>
 
 <h2>2. 外部サービスが取得する情報</h2>
-<p>本アプリが通信するのは、App Store での購入、Game Center（実績・ランキング）、運営者からのお知らせの読み込み、追加の海のデータのダウンロード、利用状況の送信（設定でオフにできます）、バディ招待に関わる場合だけです。</p>
+<p>本アプリが通信するのは、App Store での購入、Game Center（実績・ランキング）、運営者からのお知らせの読み込み、追加の海のデータのダウンロード、利用状況の送信（設定でオフにできます）、iCloud バックアップ（設定でオフにできます）、バディ招待に関わる場合だけです。</p>
 <div class="card scroll">
 <table>
 <tr><th>サービス</th><th>目的</th><th>取得される主な情報</th></tr>
@@ -32,6 +32,7 @@
 <tr><td>お知らせ<br>（GitHub Pages / GitHub, Inc.）</td><td>アプリ内の「お知らせ」の一覧を、このサイト（tabinoteapp.com）から読み込みます</td><td>利用者の情報は送りません。一般的な Web ページの閲覧と同じく、IP アドレスなどの接続記録がサイトの配信サービスに残ることがあります。運営者はこの記録を利用しません</td></tr>
 <tr><td>追加の海のデータ<br>（Cloudflare, Inc.）</td><td>追加の海を遊ぶときに、その海のデータをダウンロードします</td><td>利用者の情報は送りません。一般的な Web ページの閲覧と同じく、IP アドレスなどの接続記録が配信サービスに残ることがあります。運営者はこの記録を利用しません。<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare のプライバシーポリシー</a>に基づいて取り扱われます</td></tr>
 <tr><td>TelemetryDeck<br>（TelemetryDeck GmbH・ドイツ）</td><td>機能の使われ方の集計（設定でオフにできます）</td><td>上記の操作の記録、アプリの版、表示言語、変換したユーザーID。<a href="https://telemetrydeck.com/privacy/">TelemetryDeck のプライバシーポリシー</a>に基づいて取り扱われます</td></tr>
+<tr><td>iCloud バックアップ<br>（Apple Inc.）</td><td>セーブデータ、購入の記録、写真のバックアップ（設定でオフにできます）</td><td>利用者ご本人の iCloud の非公開領域に保存され、運営者は見ることができません。容量は利用者の iCloud を使います。Apple のプライバシーポリシーに基づいて取り扱われます</td></tr>
 <tr><td>iCloud（CloudKit）<br>（Apple Inc.）</td><td>バディ招待の記録（招待コードを使った場合のみ）</td><td>招待コード、変換したユーザーID、潜った回数（3回まで）。Apple のプライバシーポリシーに基づいて取り扱われます</td></tr>
 </table>
 </div>
@@ -65,7 +66,7 @@
 <p><strong>Usage data</strong>: the app sends records of actions — opening the app, dives, species found (by name), supply runs, opening the shop and purchases, story scenes seen — with the app version and display language to TelemetryDeck. No name, photos, location or advertising ID. Not used to identify you, for tracking or for ads. Turn it off in Settings → Share Usage Data.</p>
 <p><strong>Invite a Buddy</strong>: when you use invite codes, the app stores the code, a one-way hash of your user ID and your dive count (up to 3) in the app's database on Apple's iCloud (CloudKit), only to count friends who dived and give the rewards. No name or photos are stored. Your iCloud account is handled by Apple; the developer does not receive it.</p>
 <h2>2. Information handled by other services</h2>
-<p>The app communicates only for App Store purchases, Game Center (achievements and leaderboards), loading the developer's notices, downloading the data of added seas, sending usage data (can be turned off in Settings) and Invite a Buddy.</p>
+<p>The app communicates only for App Store purchases, Game Center (achievements and leaderboards), loading the developer's notices, downloading the data of added seas, sending usage data (can be turned off in Settings), the iCloud backup (can be turned off in Settings) and Invite a Buddy.</p>
 <div class="card scroll"><table>
 <tr><th>Service</th><th>Purpose</th><th>Main information</th></tr>
 <tr><td>Apple (Apple Inc.)</td><td>In-app purchases on the App Store (support, outfits, special gear) and checking what you own</td><td>Information under Apple's privacy policy. Payment details are handled by Apple; the developer does not receive them</td></tr>
@@ -73,6 +74,7 @@
 <tr><td>Notices (GitHub Pages / GitHub, Inc.)</td><td>The in-app Notices list is loaded from this site (tabinoteapp.com)</td><td>No information about you is sent. As with any web page, the hosting service may log connection details such as your IP address; the developer does not use these logs</td></tr>
 <tr><td>Added sea data (Cloudflare, Inc.)</td><td>The data of an added sea is downloaded when you play it</td><td>No information about you is sent. As with any web page, the delivery service may keep connection records such as your IP address. The developer does not use these records. Handled under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a></td></tr>
 <tr><td>TelemetryDeck (TelemetryDeck GmbH, Germany)</td><td>Counting how features are used (can be turned off in Settings)</td><td>The actions above, app version, display language and the hashed user ID, handled under <a href="https://telemetrydeck.com/privacy/">TelemetryDeck's privacy policy</a></td></tr>
+<tr><td>iCloud backup (Apple Inc.)</td><td>A backup of your save, purchase record and photos (can be turned off in Settings)</td><td>Kept in the private area of your own iCloud account, which the developer cannot see. It uses your iCloud storage. Handled under Apple's privacy policy</td></tr>
 <tr><td>iCloud / CloudKit (Apple Inc.)</td><td>Invite a Buddy records (only when you use invite codes)</td><td>The invite code, the hashed user ID and your dive count (up to 3), handled under Apple's privacy policy</td></tr>
 </table></div>
 <p>To confirm purchases, the app checks the purchase records it receives from the App Store on your device. Purchase records are never sent to the developer.</p>
