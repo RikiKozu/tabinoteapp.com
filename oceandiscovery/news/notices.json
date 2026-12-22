@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "id": "2026-12-sns",
+   "date": "2026-12-22",
+   "title": "公式 Instagram と X を始めました",
+   "body": "海の豆知識や、ゲームの新しい映像を毎日投稿しています。\nよかったら、のぞいてみてください。",
+   "titleEn": "Find us on Instagram and X",
+   "bodyEn": "Ocean facts and new gameplay clips, every day.\nCome and take a look.",
+   "url": "https://tabinoteapp.com/oceandiscovery/#sns",
+   "linkLabel": "公式 SNS を見る",
+   "linkLabelEn": "See our accounts",
+   "from": "",
+   "until": "",
+   "minVersion": "",
+   "maxVersion": "",
+   "important": false
+  },
+  {
    "id": "2026-11-next-update",
    "date": "2026-11-06",
    "title": "次回アップデートのお知らせ",
