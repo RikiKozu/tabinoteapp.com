@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "id": "2026-12-v13",
+   "date": "2026-12-23",
+   "title": "Ver.1.3 アップデートのお知らせ",
+   "body": "いつも Ocean Discovery を遊んでいただき、ありがとうございます。\nVer.1.3 で、岬の水族館を育てる「水族館経営」がはじまりました。\n\n◆ 岬水族館の経営\n図鑑を育てて物語を進めると、岬水族館が再オープン。\n本館・ミュージアムショップ・駐車場・船着き場など、20をこえる建物を建てて育てよう。\n入館料は、留守のあいだも券売所の金庫にたまります。\nお客さんが増えるほど、町がにぎやかになっていきます。\n\n◆ 館内を歩ける\nえさやりショーを見たり、水槽のもようがえをしたり。\n\n◆ 新しい海・川・湖\nパラオ、ガラパゴス諸島、セブ島、古代の海など、10か所が増えました。\n\n◆ 館長パス（月額）\nシーズン1は 12/25 から。水族館の運営で、30段の報酬を集めます。\n\n◆ 博士のヒント\n動画を見ると、まだ会えていない生きものの居場所を、博士が教えてくれます。\n\n◆ 生きものの動きを、よりリアルに\nサンゴをついばむ魚、群れで泳ぐ魚など。\n\n再オープンのあとは、研究所の「町へ」から岬へ行けます。",
+   "titleEn": "Ver.1.3 update",
+   "bodyEn": "Thank you for playing Ocean Discovery.\nVer.1.3 brings aquarium management to the cape.\n\n◆ Run Misaki Aquarium\nFill your field guide, follow the story, and the aquarium reopens.\nBuild and grow over 20 buildings: the main hall, a museum shop, a car park, a pier and more.\nTicket money gathers in the vault, even while you are away.\nThe more visitors, the livelier the town.\n\n◆ Walk inside\nWatch feeding shows and redecorate the tanks.\n\n◆ New seas, rivers and lakes\nPalau, the Galapagos, Cebu, the Ancient Sea and more: 10 new places to dive.\n\n◆ Curator Pass (monthly)\nSeason 1 starts on December 25. Run the aquarium and collect 30 steps of rewards.\n\n◆ Dr. Shiomi's hints\nWatch a video, and she tells you where a creature you have not met yet lives.\n\n◆ More lifelike sea life\nFish that peck at coral, fish that swim in schools, and more.\n\nOnce the aquarium has reopened, go to the cape from the lab.",
+   "url": "",
+   "linkLabel": "",
+   "linkLabelEn": "",
+   "from": "",
+   "until": "",
+   "minVersion": "1.3.0",
+   "maxVersion": "",
+   "important": false,
+   "popup": false,
+   "image": "",
+   "titleKana": "Ver.1.3 アップデートの おしらせ",
+   "bodyKana": "いつも Ocean Discovery を あそんで いただき、ありがとう ございます。\nVer.1.3 で、みさきの すいぞくかんを そだてる「すいぞくかんけいえい」が はじまりました。\n\n◆ みさきすいぞくかんの けいえい\nずかんを そだてて ものがたりを すすめると、みさきすいぞくかんが さいオープン。\nほんかん・ミュージアムショップ・ちゅうしゃじょう・ふなつきばなど、20を こえる たてものを たてて そだてよう。\nにゅうかんりょうは、るすの あいだも けんばいしょの きんこに たまります。\nおきゃくさんが ふえるほど、まちが にぎやかに なって いきます。\n\n◆ かんないを あるける\nえさやりショーを みたり、すいそうの もようがえを したり。\n\n◆ あたらしい うみ・かわ・みずうみ\nパラオ、ガラパゴスしょとう、セブとう、こだいの うみなど、10かしょが ふえました。\n\n◆ かんちょうパス（げつがく）\nシーズン1は 12/25 から。すいぞくかんの うんえいで、30だんの ほうしゅうを あつめます。\n\n◆ はかせの ヒント\nどうがを みると、まだ あえて いない いきものの いばしょを、はかせが おしえて くれます。\n\n◆ いきものの うごきを、より リアルに\nサンゴを ついばむ さかな、むれで およぐ さかななど。\n\nさいオープンの あとは、けんきゅうしょの「まちへ」から みさきへ いけます。",
+   "linkLabelKana": ""
+  },
+  {
    "id": "2026-12-sns",
    "date": "2026-12-22",
    "title": "公式 Instagram と X を始めました",
